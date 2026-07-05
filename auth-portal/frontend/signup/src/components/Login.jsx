@@ -84,7 +84,7 @@ const Login = () => {
       <div className="auth-intro">
         <span className="eyebrow">
           <ShieldCheck size={18} />
-          Secure MERN Workspace
+          Secure MERN Workspace1
         </span>
         <h1>Professional VaultHub access for work, demos, and reviews.</h1>
         <p>
