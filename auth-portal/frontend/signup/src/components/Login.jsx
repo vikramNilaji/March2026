@@ -39,11 +39,14 @@ const Login = () => {
 
     try {
       setIsLoading(true);
-      const response = await fetch("https://vaulthub-xm1r.onrender.com/signin", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      });
+      const response = await fetch(
+        "https://vaulthub-xm1r.onrender.com/signin",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(formData),
+        },
+      );
 
       const contentType = response.headers.get("content-type");
       if (!contentType || !contentType.includes("application/json")) {
@@ -124,7 +127,11 @@ const Login = () => {
               autoComplete="current-password"
             />
           </label>
-          <button type="submit" className="primary-auth-btn" disabled={isLoading}>
+          <button
+            type="submit"
+            className="primary-auth-btn"
+            disabled={isLoading}
+          >
             {isLoading ? <span className="spinner" /> : "Log in"}
             {!isLoading && <ArrowRight size={18} />}
           </button>
