@@ -53,7 +53,7 @@ const Login = () => {
         throw new Error("The server response was not valid JSON.");
       }
 
-      const data = await response.json();
+      const data = await response.json()
 
       if (response.ok) {
         localStorage.setItem("token", data.token);
